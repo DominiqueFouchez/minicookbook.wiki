@@ -66,4 +66,8 @@ Here is the setup, needed once first installation of package has been done the f
 
 `imageDifferenceDriver.py $repo/output --rerun 1 @visitlist.txt -C $DIADIR/dia_pipe/config/imageDifferenceDriver.py --cores 12`
 
+`export atract = 5555`
 
+`associationDriver.py $repo/output --rerun 1 --id tract=$atract filter=u^g^r^i^z^y --cores 1`
+
+`forcedPhotCcdDiaDriver.py $repo/output  --rerun 1 @visitlist.txt --cores 12`

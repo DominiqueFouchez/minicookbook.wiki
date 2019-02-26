@@ -62,6 +62,8 @@ Here is the setup, needed once first installation of package has been done the f
 
 `export repo =` _repo with calexp and coadd _
 
+Would be good to produce first a repo with a coadd made from a list of visita covering a perios (a year .. or less) then to do imdiff with another set of visit (next year .. or next visits)
+
 `echo '--id visit=00182014' > visitlist.txt`
 
 `imageDifferenceDriver.py $repo/output --rerun 1 @visitlist.txt -C $DIADIR/dia_pipe/config/imageDifferenceDriver.py --cores 12`
